@@ -4297,6 +4297,47 @@
       },
       "presale_new_high_count": 9,
       "rent_new_high_count": 144
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-01",
+      "generated_at": "2026-12-01T20:53:13.223779+09:00",
+      "sent_messages": 2,
+      "new_count": 2582,
+      "counts_by_sido": {
+        "경기": 767,
+        "서울": 276,
+        "경남": 214,
+        "부산": 192,
+        "전남광주": 189,
+        "인천": 164,
+        "충남": 114,
+        "충북": 111,
+        "대전": 107,
+        "경북": 92,
+        "대구": 90,
+        "전북": 86,
+        "강원": 73,
+        "울산": 59,
+        "세종": 37,
+        "제주": 11
+      },
+      "rebound_count": 1129,
+      "new_high_count": 233,
+      "first_trade_count": 11,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11650",
+        "sido_short": "서울",
+        "sigungu": "서초구",
+        "apt_nm": "아크로리버파크",
+        "exclu_use_ar": 112.93,
+        "floor": 22,
+        "deal_amount_manwon": 690000,
+        "deal_date": "2026-10-30"
+      },
+      "presale_new_high_count": 24,
+      "rent_new_high_count": 169
     }
   ]
 }
