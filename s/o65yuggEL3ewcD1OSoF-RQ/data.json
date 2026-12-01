@@ -2832,6 +2832,23 @@
       "districts": {
         "강남구": 8
       }
+    },
+    {
+      "kind": "trades",
+      "date": "2026-12-01",
+      "generated_at": "2026-12-01T20:45:25.501975+09:00",
+      "sent_messages": 3,
+      "new_count": 10,
+      "new_high_count": 1,
+      "cancelled_count": 1,
+      "first_trade_count": 2,
+      "folded_months": [
+        "202609"
+      ],
+      "coverage_from": "202605",
+      "districts": {
+        "강남구": 10
+      }
     }
   ],
   "top5": [
