@@ -2900,6 +2900,21 @@
       "districts": {
         "강남구": 10
       }
+    },
+    {
+      "kind": "trades",
+      "date": "2026-12-03",
+      "generated_at": "2026-12-03T03:12:34.709399+09:00",
+      "sent_messages": 3,
+      "new_count": 10,
+      "new_high_count": 3,
+      "cancelled_count": 2,
+      "first_trade_count": 1,
+      "folded_months": [],
+      "coverage_from": "202605",
+      "districts": {
+        "강남구": 10
+      }
     }
   ],
   "top5": [
