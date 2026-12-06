@@ -4699,6 +4699,35 @@
       },
       "presale_new_high_count": 19,
       "rent_new_high_count": 88
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-06",
+      "generated_at": "2026-12-06T12:57:46.904859+09:00",
+      "sent_messages": 2,
+      "new_count": 15,
+      "counts_by_sido": {
+        "경기": 7,
+        "서울": 6,
+        "전남광주": 1,
+        "울산": 1
+      },
+      "rebound_count": 6,
+      "new_high_count": 4,
+      "first_trade_count": 1,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11560",
+        "sido_short": "서울",
+        "sigungu": "영등포구",
+        "apt_nm": "당산푸르지오",
+        "exclu_use_ar": 84.98,
+        "floor": 16,
+        "deal_amount_manwon": 183000,
+        "deal_date": "2026-11-09"
+      },
+      "presale_new_high_count": 2,
+      "rent_new_high_count": 32
     }
   ]
 }

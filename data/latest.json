@@ -67,43 +67,31 @@
   },
   "top5": {
     "kind": "top5",
-    "date": "2026-12-05",
-    "generated_at": "2026-12-05T13:23:37.385246+09:00",
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T12:57:46.904859+09:00",
     "sent_messages": 2,
-    "new_count": 1202,
+    "new_count": 15,
     "counts_by_sido": {
-      "경기": 414,
-      "서울": 128,
-      "경남": 90,
-      "부산": 78,
-      "전남광주": 72,
-      "인천": 68,
-      "경북": 62,
-      "전북": 50,
-      "대구": 48,
-      "충북": 44,
-      "충남": 42,
-      "강원": 32,
-      "울산": 31,
-      "대전": 22,
-      "세종": 15,
-      "제주": 6
+      "경기": 7,
+      "서울": 6,
+      "전남광주": 1,
+      "울산": 1
     },
-    "rebound_count": 541,
-    "new_high_count": 129,
-    "first_trade_count": 8,
+    "rebound_count": 6,
+    "new_high_count": 4,
+    "first_trade_count": 1,
     "baseline_complete": true,
     "top1": {
-      "sgg_cd": "11170",
+      "sgg_cd": "11560",
       "sido_short": "서울",
-      "sigungu": "용산구",
-      "apt_nm": "센트럴파크",
-      "exclu_use_ar": 114.5011,
-      "floor": 27,
-      "deal_amount_manwon": 425000,
-      "deal_date": "2026-11-11"
+      "sigungu": "영등포구",
+      "apt_nm": "당산푸르지오",
+      "exclu_use_ar": 84.98,
+      "floor": 16,
+      "deal_amount_manwon": 183000,
+      "deal_date": "2026-11-09"
     },
-    "presale_new_high_count": 19,
-    "rent_new_high_count": 88
+    "presale_new_high_count": 2,
+    "rent_new_high_count": 32
   }
 }
