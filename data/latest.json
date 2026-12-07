@@ -67,31 +67,33 @@
   },
   "top5": {
     "kind": "top5",
-    "date": "2026-12-06",
-    "generated_at": "2026-12-06T12:57:46.904859+09:00",
+    "date": "2026-12-07",
+    "generated_at": "2026-12-07T13:17:34.063784+09:00",
     "sent_messages": 2,
-    "new_count": 15,
+    "new_count": 120,
     "counts_by_sido": {
-      "경기": 7,
-      "서울": 6,
-      "전남광주": 1,
-      "울산": 1
+      "경기": 61,
+      "대구": 25,
+      "충남": 18,
+      "부산": 14,
+      "인천": 1,
+      "세종": 1
     },
-    "rebound_count": 6,
-    "new_high_count": 4,
-    "first_trade_count": 1,
+    "rebound_count": 56,
+    "new_high_count": 21,
+    "first_trade_count": 0,
     "baseline_complete": true,
     "top1": {
-      "sgg_cd": "11560",
-      "sido_short": "서울",
-      "sigungu": "영등포구",
-      "apt_nm": "당산푸르지오",
-      "exclu_use_ar": 84.98,
-      "floor": 16,
-      "deal_amount_manwon": 183000,
+      "sgg_cd": "41117",
+      "sido_short": "경기",
+      "sigungu": "수원시 영통구",
+      "apt_nm": "자연앤힐스테이트",
+      "exclu_use_ar": 84.55,
+      "floor": 33,
+      "deal_amount_manwon": 216500,
       "deal_date": "2026-11-09"
     },
-    "presale_new_high_count": 2,
-    "rent_new_high_count": 32
+    "presale_new_high_count": 1,
+    "rent_new_high_count": 26
   }
 }
