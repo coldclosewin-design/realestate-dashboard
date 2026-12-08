@@ -4891,6 +4891,47 @@
       },
       "presale_new_high_count": 1,
       "rent_new_high_count": 26
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T17:13:31.092391+09:00",
+      "sent_messages": 2,
+      "new_count": 2346,
+      "counts_by_sido": {
+        "경기": 674,
+        "부산": 190,
+        "서울": 180,
+        "경남": 166,
+        "인천": 158,
+        "전남광주": 147,
+        "충남": 140,
+        "대구": 117,
+        "대전": 99,
+        "경북": 97,
+        "충북": 94,
+        "전북": 92,
+        "강원": 74,
+        "울산": 67,
+        "세종": 36,
+        "제주": 15
+      },
+      "rebound_count": 1029,
+      "new_high_count": 193,
+      "first_trade_count": 11,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11680",
+        "sido_short": "서울",
+        "sigungu": "강남구",
+        "apt_nm": "신현대9차",
+        "exclu_use_ar": 111.38,
+        "floor": 4,
+        "deal_amount_manwon": 660000,
+        "deal_date": "2026-12-03"
+      },
+      "presale_new_high_count": 20,
+      "rent_new_high_count": 139
     }
   ]
 }
