@@ -4998,6 +4998,47 @@
       },
       "presale_new_high_count": 20,
       "rent_new_high_count": 139
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-09",
+      "generated_at": "2026-12-09T16:42:01.052461+09:00",
+      "sent_messages": 2,
+      "new_count": 1402,
+      "counts_by_sido": {
+        "경기": 460,
+        "서울": 157,
+        "전남광주": 101,
+        "경남": 89,
+        "인천": 84,
+        "부산": 82,
+        "충남": 79,
+        "경북": 61,
+        "대구": 56,
+        "충북": 54,
+        "대전": 48,
+        "전북": 47,
+        "강원": 46,
+        "울산": 17,
+        "세종": 11,
+        "제주": 10
+      },
+      "rebound_count": 605,
+      "new_high_count": 145,
+      "first_trade_count": 11,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11680",
+        "sido_short": "서울",
+        "sigungu": "강남구",
+        "apt_nm": "한보미도맨션1",
+        "exclu_use_ar": 191.07,
+        "floor": 11,
+        "deal_amount_manwon": 580000,
+        "deal_date": "2026-12-08"
+      },
+      "presale_new_high_count": 24,
+      "rent_new_high_count": 79
     }
   ]
 }
