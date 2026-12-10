@@ -5105,6 +5105,47 @@
       },
       "presale_new_high_count": 24,
       "rent_new_high_count": 79
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-10",
+      "generated_at": "2026-12-10T20:18:05.279490+09:00",
+      "sent_messages": 2,
+      "new_count": 1208,
+      "counts_by_sido": {
+        "경기": 408,
+        "서울": 170,
+        "인천": 81,
+        "전남광주": 70,
+        "부산": 68,
+        "충남": 67,
+        "경북": 58,
+        "경남": 47,
+        "대구": 45,
+        "전북": 40,
+        "강원": 33,
+        "충북": 31,
+        "세종": 30,
+        "울산": 28,
+        "대전": 25,
+        "제주": 7
+      },
+      "rebound_count": 491,
+      "new_high_count": 140,
+      "first_trade_count": 16,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11680",
+        "sido_short": "서울",
+        "sigungu": "강남구",
+        "apt_nm": "타워팰리스1",
+        "exclu_use_ar": 244.66,
+        "floor": 48,
+        "deal_amount_manwon": 930000,
+        "deal_date": "2026-11-18"
+      },
+      "presale_new_high_count": 16,
+      "rent_new_high_count": 130
     }
   ]
 }
