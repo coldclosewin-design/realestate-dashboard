@@ -5426,6 +5426,32 @@
       },
       "presale_new_high_count": 15,
       "rent_new_high_count": 95
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-13",
+      "generated_at": "2026-12-13T19:00:40.947539+09:00",
+      "sent_messages": 1,
+      "new_count": 1,
+      "counts_by_sido": {
+        "울산": 1
+      },
+      "rebound_count": 1,
+      "new_high_count": 0,
+      "first_trade_count": 0,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "31140",
+        "sido_short": "울산",
+        "sigungu": "남구",
+        "apt_nm": "울산센트럴자이",
+        "exclu_use_ar": 84.505,
+        "floor": 12,
+        "deal_amount_manwon": 51000,
+        "deal_date": "2026-11-18"
+      },
+      "presale_new_high_count": 2,
+      "rent_new_high_count": 37
     }
   ]
 }
