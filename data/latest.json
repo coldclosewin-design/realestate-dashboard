@@ -67,28 +67,32 @@
   },
   "top5": {
     "kind": "top5",
-    "date": "2026-12-13",
-    "generated_at": "2026-12-13T19:00:40.947539+09:00",
-    "sent_messages": 1,
-    "new_count": 1,
+    "date": "2026-12-14",
+    "generated_at": "2026-12-14T19:45:43.407661+09:00",
+    "sent_messages": 2,
+    "new_count": 23,
     "counts_by_sido": {
-      "울산": 1
+      "부산": 13,
+      "경기": 7,
+      "서울": 1,
+      "충북": 1,
+      "충남": 1
     },
-    "rebound_count": 1,
-    "new_high_count": 0,
+    "rebound_count": 6,
+    "new_high_count": 1,
     "first_trade_count": 0,
     "baseline_complete": true,
     "top1": {
-      "sgg_cd": "31140",
-      "sido_short": "울산",
-      "sigungu": "남구",
-      "apt_nm": "울산센트럴자이",
-      "exclu_use_ar": 84.505,
-      "floor": 12,
-      "deal_amount_manwon": 51000,
-      "deal_date": "2026-11-18"
+      "sgg_cd": "26350",
+      "sido_short": "부산",
+      "sigungu": "해운대구",
+      "apt_nm": "해운대두산위브더제니스",
+      "exclu_use_ar": 118.3775,
+      "floor": 10,
+      "deal_amount_manwon": 154800,
+      "deal_date": "2026-10-19"
     },
-    "presale_new_high_count": 2,
-    "rent_new_high_count": 37
+    "presale_new_high_count": 0,
+    "rent_new_high_count": 19
   }
 }
