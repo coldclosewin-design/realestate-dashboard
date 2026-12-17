@@ -5721,6 +5721,47 @@
       },
       "presale_new_high_count": 23,
       "rent_new_high_count": 94
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-17",
+      "generated_at": "2026-12-17T12:16:33.285544+09:00",
+      "sent_messages": 2,
+      "new_count": 1267,
+      "counts_by_sido": {
+        "경기": 360,
+        "서울": 166,
+        "경남": 89,
+        "인천": 74,
+        "전남광주": 71,
+        "충남": 70,
+        "대전": 66,
+        "경북": 64,
+        "부산": 62,
+        "충북": 60,
+        "전북": 52,
+        "강원": 43,
+        "대구": 41,
+        "울산": 34,
+        "세종": 10,
+        "제주": 5
+      },
+      "rebound_count": 530,
+      "new_high_count": 133,
+      "first_trade_count": 9,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11170",
+        "sido_short": "서울",
+        "sigungu": "용산구",
+        "apt_nm": "신동아1",
+        "exclu_use_ar": 84.93,
+        "floor": 1,
+        "deal_amount_manwon": 390000,
+        "deal_date": "2026-11-19"
+      },
+      "presale_new_high_count": 25,
+      "rent_new_high_count": 137
     }
   ]
 }
