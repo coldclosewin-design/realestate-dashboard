@@ -67,43 +67,30 @@
   },
   "top5": {
     "kind": "top5",
-    "date": "2026-12-19",
-    "generated_at": "2026-12-19T11:13:57.067471+09:00",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-20T10:57:10.701747+09:00",
     "sent_messages": 2,
-    "new_count": 1097,
+    "new_count": 14,
     "counts_by_sido": {
-      "경기": 344,
-      "서울": 98,
-      "부산": 83,
-      "경남": 73,
-      "전남광주": 72,
-      "충남": 68,
-      "대구": 55,
-      "경북": 53,
-      "전북": 51,
-      "충북": 49,
-      "인천": 46,
-      "대전": 36,
-      "강원": 33,
-      "울산": 20,
-      "세종": 8,
-      "제주": 8
+      "경기": 8,
+      "서울": 5,
+      "부산": 1
     },
-    "rebound_count": 452,
-    "new_high_count": 123,
-    "first_trade_count": 22,
+    "rebound_count": 6,
+    "new_high_count": 2,
+    "first_trade_count": 0,
     "baseline_complete": true,
     "top1": {
-      "sgg_cd": "11680",
+      "sgg_cd": "11470",
       "sido_short": "서울",
-      "sigungu": "강남구",
-      "apt_nm": "현대2차(10,11,20,23,24,25동)",
-      "exclu_use_ar": 196.84,
-      "floor": 14,
-      "deal_amount_manwon": 970000,
-      "deal_date": "2026-11-09"
+      "sigungu": "양천구",
+      "apt_nm": "목동신시가지3",
+      "exclu_use_ar": 64.98,
+      "floor": 12,
+      "deal_amount_manwon": 245000,
+      "deal_date": "2026-12-02"
     },
-    "presale_new_high_count": 17,
-    "rent_new_high_count": 120
+    "presale_new_high_count": 0,
+    "rent_new_high_count": 37
   }
 }
