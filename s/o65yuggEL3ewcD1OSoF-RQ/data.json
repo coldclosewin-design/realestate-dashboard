@@ -6136,6 +6136,35 @@
       },
       "presale_new_high_count": 0,
       "rent_new_high_count": 37
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-21",
+      "generated_at": "2026-12-21T11:08:04.475791+09:00",
+      "sent_messages": 2,
+      "new_count": 59,
+      "counts_by_sido": {
+        "경기": 48,
+        "충남": 5,
+        "서울": 4,
+        "부산": 2
+      },
+      "rebound_count": 24,
+      "new_high_count": 9,
+      "first_trade_count": 0,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "41117",
+        "sido_short": "경기",
+        "sigungu": "수원시 영통구",
+        "apt_nm": "광교중흥에스클래스",
+        "exclu_use_ar": 109.5277,
+        "floor": 18,
+        "deal_amount_manwon": 235000,
+        "deal_date": "2026-11-30"
+      },
+      "presale_new_high_count": 1,
+      "rent_new_high_count": 29
     }
   ]
 }
