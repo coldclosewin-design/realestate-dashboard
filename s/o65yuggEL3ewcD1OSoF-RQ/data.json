@@ -6231,6 +6231,47 @@
       },
       "presale_new_high_count": 1,
       "rent_new_high_count": 29
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-22",
+      "generated_at": "2026-12-22T12:56:48.187444+09:00",
+      "sent_messages": 2,
+      "new_count": 2200,
+      "counts_by_sido": {
+        "경기": 611,
+        "서울": 167,
+        "전남광주": 154,
+        "부산": 149,
+        "경남": 149,
+        "인천": 140,
+        "충남": 126,
+        "전북": 116,
+        "경북": 114,
+        "충북": 108,
+        "대구": 101,
+        "대전": 90,
+        "강원": 84,
+        "울산": 51,
+        "세종": 33,
+        "제주": 7
+      },
+      "rebound_count": 924,
+      "new_high_count": 152,
+      "first_trade_count": 7,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11650",
+        "sido_short": "서울",
+        "sigungu": "서초구",
+        "apt_nm": "반포힐스테이트",
+        "exclu_use_ar": 84.77,
+        "floor": 21,
+        "deal_amount_manwon": 420000,
+        "deal_date": "2026-12-07"
+      },
+      "presale_new_high_count": 12,
+      "rent_new_high_count": 164
     }
   ]
 }
