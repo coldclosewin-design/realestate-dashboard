@@ -6430,6 +6430,47 @@
       },
       "presale_new_high_count": 21,
       "rent_new_high_count": 95
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24T12:16:56.818680+09:00",
+      "sent_messages": 2,
+      "new_count": 1295,
+      "counts_by_sido": {
+        "경기": 401,
+        "서울": 145,
+        "경남": 101,
+        "부산": 86,
+        "인천": 86,
+        "전남광주": 79,
+        "충남": 69,
+        "경북": 54,
+        "강원": 53,
+        "대구": 51,
+        "충북": 49,
+        "대전": 42,
+        "전북": 39,
+        "울산": 19,
+        "세종": 14,
+        "제주": 7
+      },
+      "rebound_count": 528,
+      "new_high_count": 102,
+      "first_trade_count": 7,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11740",
+        "sido_short": "서울",
+        "sigungu": "강동구",
+        "apt_nm": "올림픽파크포레온",
+        "exclu_use_ar": 144.96,
+        "floor": 31,
+        "deal_amount_manwon": 505000,
+        "deal_date": "2026-12-11"
+      },
+      "presale_new_high_count": 14,
+      "rent_new_high_count": 206
     }
   ]
 }
