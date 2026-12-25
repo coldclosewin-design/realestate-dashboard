@@ -52,17 +52,17 @@
   },
   "trades": {
     "kind": "trades",
-    "date": "2026-12-24",
-    "generated_at": "2026-12-24T12:13:55.688906+09:00",
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T12:03:15.785457+09:00",
     "sent_messages": 2,
-    "new_count": 18,
-    "new_high_count": 0,
-    "cancelled_count": 1,
-    "first_trade_count": 5,
+    "new_count": 5,
+    "new_high_count": 2,
+    "cancelled_count": 0,
+    "first_trade_count": 1,
     "folded_months": [],
     "coverage_from": "202605",
     "districts": {
-      "강남구": 18
+      "강남구": 5
     }
   },
   "top5": {
