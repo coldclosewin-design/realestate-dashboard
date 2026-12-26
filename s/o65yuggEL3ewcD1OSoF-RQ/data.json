@@ -6644,6 +6644,35 @@
       },
       "presale_new_high_count": 9,
       "rent_new_high_count": 132
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-26",
+      "generated_at": "2026-12-26T12:03:18.028089+09:00",
+      "sent_messages": 2,
+      "new_count": 13,
+      "counts_by_sido": {
+        "경기": 10,
+        "서울": 1,
+        "부산": 1,
+        "경남": 1
+      },
+      "rebound_count": 7,
+      "new_high_count": 1,
+      "first_trade_count": 1,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11230",
+        "sido_short": "서울",
+        "sigungu": "동대문구",
+        "apt_nm": "래미안라그란데(201동~211동)",
+        "exclu_use_ar": 59.95,
+        "floor": 19,
+        "deal_amount_manwon": 164000,
+        "deal_date": "2026-10-21"
+      },
+      "presale_new_high_count": 0,
+      "rent_new_high_count": 29
     }
   ]
 }
