@@ -6816,6 +6816,33 @@
       },
       "presale_new_high_count": 0,
       "rent_new_high_count": 24
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-28",
+      "generated_at": "2026-12-28T11:52:56.356384+09:00",
+      "sent_messages": 1,
+      "new_count": 21,
+      "counts_by_sido": {
+        "경기": 17,
+        "울산": 4
+      },
+      "rebound_count": 12,
+      "new_high_count": 1,
+      "first_trade_count": 0,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "41115",
+        "sido_short": "경기",
+        "sigungu": "수원시 팔달구",
+        "apt_nm": "수원역푸르지오자이",
+        "exclu_use_ar": 84.99,
+        "floor": 12,
+        "deal_amount_manwon": 109500,
+        "deal_date": "2026-12-22"
+      },
+      "presale_new_high_count": 0,
+      "rent_new_high_count": 0
     }
   ]
 }
