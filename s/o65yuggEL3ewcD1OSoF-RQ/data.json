@@ -6909,6 +6909,47 @@
       },
       "presale_new_high_count": 0,
       "rent_new_high_count": 0
+    },
+    {
+      "kind": "top5",
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29T13:40:20.926993+09:00",
+      "sent_messages": 2,
+      "new_count": 2311,
+      "counts_by_sido": {
+        "경기": 596,
+        "서울": 224,
+        "전남광주": 179,
+        "경남": 169,
+        "충남": 156,
+        "인천": 154,
+        "부산": 137,
+        "대구": 137,
+        "경북": 119,
+        "충북": 95,
+        "전북": 91,
+        "강원": 89,
+        "대전": 81,
+        "울산": 43,
+        "세종": 26,
+        "제주": 15
+      },
+      "rebound_count": 918,
+      "new_high_count": 210,
+      "first_trade_count": 23,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "11170",
+        "sido_short": "서울",
+        "sigungu": "용산구",
+        "apt_nm": "센트럴파크",
+        "exclu_use_ar": 114.5011,
+        "floor": 14,
+        "deal_amount_manwon": 414000,
+        "deal_date": "2026-11-13"
+      },
+      "presale_new_high_count": 6,
+      "rent_new_high_count": 145
     }
   ]
 }
