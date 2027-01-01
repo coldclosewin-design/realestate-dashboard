@@ -4718,6 +4718,23 @@
       "districts": {
         "강남구": 7
       }
+    },
+    {
+      "kind": "trades",
+      "date": "2027-01-01",
+      "generated_at": "2027-01-01T12:46:55.507257+09:00",
+      "sent_messages": 2,
+      "new_count": 8,
+      "new_high_count": 0,
+      "cancelled_count": 2,
+      "first_trade_count": 5,
+      "folded_months": [
+        "202610"
+      ],
+      "coverage_from": "202605",
+      "districts": {
+        "강남구": 8
+      }
     }
   ],
   "top5": [
