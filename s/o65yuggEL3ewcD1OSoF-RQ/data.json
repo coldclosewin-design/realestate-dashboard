@@ -7298,6 +7298,34 @@
       },
       "presale_new_high_count": 8,
       "rent_new_high_count": 110
+    },
+    {
+      "kind": "top5",
+      "date": "2027-01-02",
+      "generated_at": "2027-01-02T12:30:57.553601+09:00",
+      "sent_messages": 1,
+      "new_count": 8,
+      "counts_by_sido": {
+        "경기": 6,
+        "인천": 1,
+        "경북": 1
+      },
+      "rebound_count": 4,
+      "new_high_count": 1,
+      "first_trade_count": 0,
+      "baseline_complete": true,
+      "top1": {
+        "sgg_cd": "41115",
+        "sido_short": "경기",
+        "sigungu": "수원시 팔달구",
+        "apt_nm": "화서주공4단지",
+        "exclu_use_ar": 59.98,
+        "floor": 14,
+        "deal_amount_manwon": 91500,
+        "deal_date": "2026-12-28"
+      },
+      "presale_new_high_count": 1,
+      "rent_new_high_count": 27
     }
   ]
 }
